@@ -6,6 +6,8 @@ It starts, stops, and monitors a local inference server, shows GPU/RAM/slot
 usage, manages API keys, and prints an OpenCode/OpenAI-compatible client config.
 Standard library only — no dependencies.
 
+> Full model setup guide: <https://github.com/nmductech/qwen4-rtx3060-guide>
+
 ## Features
 
 - One command to start/stop/restart a model
